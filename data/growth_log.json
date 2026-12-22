@@ -1,11 +1,6 @@
 {
   "runs": [
     {
-      "date": "2026-09-13 01:06",
-      "followers": 0,
-      "liked": 0
-    },
-    {
       "date": "2026-09-14 01:53",
       "followers": 0,
       "liked": 0
@@ -497,6 +492,11 @@
     },
     {
       "date": "2026-12-22 06:33",
+      "followers": 0,
+      "liked": 0
+    },
+    {
+      "date": "2026-12-23 04:51",
       "followers": 0,
       "liked": 0
     }
